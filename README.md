@@ -37,7 +37,7 @@ A beginner-friendly expense tracking application built using Python and Streamli
 
 ## 📫 Connect With Me
 
-- **LinkedIn:** [Your LinkedIn Profile URL]
+- **LinkedIn:** www.linkedin.com/in/dhammsar
 - **GitHub:** https://github.com/Dhammsar121
 
 ---
